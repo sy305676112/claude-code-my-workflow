@@ -141,3 +141,34 @@ Check git log and quality_reports/plans/ for current state.
 - C2 rule made per-statement (IS/BS/SCF: 1 / 0.5 / 0) for cross-group consistency.
 - Open question for user: G13 year-end market caps are unsourced (not firm-disclosed form) — apply R-A2a or not.
 - Waiting on two cross-group consistency audits (Porter depth & Z-model fit; price sources, debt/lease footnotes, EBIT coverage).
+
+
+---
+**Context compaction (auto) at 14:53**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:54**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:54**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:54**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:54**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:54**
+Check git log and quality_reports/plans/ for current state.
+- Consistency audit (prices/debt/coverage) returned: existing deductions consistent; no new deductions. R-F3 and R-F2b wording tightened (lease liabilities or any maturity info; EBIT coverage only where interest expense exists).
