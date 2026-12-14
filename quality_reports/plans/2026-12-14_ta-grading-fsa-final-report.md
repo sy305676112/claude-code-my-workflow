@@ -1,6 +1,6 @@
 # Plan: TA Grading — FSA Final Report
 
-**Status:** DRAFT (under discussion with user — no grading started)
+**Status:** APPROVED (2026-12-14) — in progress
 **Date:** 2026-12-14
 **Branch:** claude/practical-gates-n43lnr
 
@@ -129,7 +129,13 @@ extracted text, grades or comments to this repo.**
   user as files (container is ephemeral — download them), or in a separate
   private repo if the user wants persistence.
 
-## Open questions for user
+## Decisions (user, 2026-12-14)
+
+- Storage: separate **private** repo `ta-grading` (user to create; integration lacked create permission). Until then, run locally in git-ignored `grading/private/`.
+- Rubric weights, mapping A (linear min–max, 0.5 steps), English comments without sub-scores: accepted.
+- Group 9: no submission; not graded. No extra penalties beyond the rubric.
+
+## Open questions (resolved)
 
 1. Storage: gitignored + file delivery, or a new private repo?
 2. Rubric weights OK? Any item the instructor emphasizes more/less?

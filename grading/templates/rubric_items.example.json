@@ -1,0 +1,19 @@
+{
+  "assignment": "Example Lab Report",
+  "raw_total": 20,
+  "step": 0.5,
+  "bonus_max": 1,
+  "final_range": [16, 20],
+  "final_step": 0.5,
+  "sections": [
+    {"id": "A", "name": "Methods", "items": [
+      {"id": "A1", "name": "Protocol followed and documented", "max": 4},
+      {"id": "A2", "name": "Controls and replication", "max": 4}]},
+    {"id": "B", "name": "Results & discussion", "items": [
+      {"id": "B1", "name": "Results presented with appropriate figures", "max": 5},
+      {"id": "B2", "name": "Interpretation linked to hypothesis", "max": 5}]},
+    {"id": "P", "name": "Presentation", "items": [
+      {"id": "P1", "name": "Writing, labeling, format", "max": 1},
+      {"id": "P2", "name": "Accuracy and consistency", "max": 1}]}
+  ]
+}

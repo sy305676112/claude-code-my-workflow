@@ -197,6 +197,10 @@ Rules use path-scoped loading: **always-on** rules load every session (~100 line
 | `constitutional-governance.md` | Template for defining non-negotiable principles vs. preferences |
 | `skill-template.md` | Academic skill creation template with domain-specific examples |
 
+### TA Grading (`grading/`)
+
+A workflow for grading a batch of student submissions with one consistent standard: rubric from the guidelines → per-submission evidence extraction by subagents (no scoring) → central item-by-item scoring across all submissions → optional raw → final range mapping → per-submission records, summary CSV, ready-to-paste comments and a calibration matrix (`grading/scripts/build_grades.py`). Student data stays in git-ignored `grading/private/` (ideally a separate private repo). See [`grading/README.md`](grading/README.md).
+
 </details>
 
 ---
