@@ -39,3 +39,69 @@ with a consistent rubric, detailed per-group records and student-facing comments
 
 ---
 **Context compaction (auto)** fired repeatedly 14:35–14:38 (pre-compact hook); state is in git log and the plan.
+
+
+---
+**Context compaction (auto) at 14:38**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:39**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:41**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:41**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:43**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:43**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:43**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:44**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:44**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:45**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:45**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:45**
+Check git log and quality_reports/plans/ for current state.
+
+## Round 2 — defensibility (user request)
+- Goal: every deduction must be backed by verbatim report evidence (PDF + printed page) so a challenge can be answered; finals 55–59, whole numbers.
+- Approach: adversarial verification agents per deduction (try to refute; restore points if refuted); cross-group consistency audits (Porter depth, Z-model fit, price sources, debt/lease footnotes, interest coverage); explicit calibration rules (R-*) added to the rubric.
+- Mapping switched to deduction-based: Final = 59 − ⌊points short of 62⌋, min 55 (absolute, explainable per point).
+- build_grades.py: `mapping` option (linear | deduction), per-item `rule` and `evidence`, `bonus_missed`, shareable `deduction_sheets/`, rule-application table in calibration.
