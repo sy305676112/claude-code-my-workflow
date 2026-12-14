@@ -95,3 +95,49 @@ Check git log and quality_reports/plans/ for current state.
 ---
 **Context compaction (auto) at 14:50**
 Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:50**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:50**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:51**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:51**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:51**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:51**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:52**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:52**
+Check git log and quality_reports/plans/ for current state.
+
+## Round 2 progress
+- All 8 verification agents returned: most deductions CONFIRMED with verbatim quotes; REFUTED/withdrawn: G08 B4, G12 B3, G15 B3, G10 I2 (points restored). Several sub-points dropped from justifications (only evidence-backed sub-points kept).
+- C2 rule made per-statement (IS/BS/SCF: 1 / 0.5 / 0) for cross-group consistency.
+- Open question for user: G13 year-end market caps are unsourced (not firm-disclosed form) — apply R-A2a or not.
+- Waiting on two cross-group consistency audits (Porter depth & Z-model fit; price sources, debt/lease footnotes, EBIT coverage).
