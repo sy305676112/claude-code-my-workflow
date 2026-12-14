@@ -45,3 +45,28 @@ with a consistent rubric, detailed per-group records and student-facing comments
 - Approach: adversarial verification agents per deduction (try to refute; restore points if refuted); cross-group consistency audits (Porter depth, Z-model fit, price sources, debt/lease footnotes, interest coverage); explicit calibration rules (R-*) added to the rubric.
 - Mapping switched to deduction-based: Final = 59 − ⌊points short of 62⌋, min 55 (absolute, explainable per point).
 - build_grades.py: `mapping` option (linear | deduction), per-item `rule` and `evidence`, `bonus_missed`, shareable `deduction_sheets/`, rule-application table in calibration.
+
+
+---
+**Context compaction (auto) at 14:48**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:48**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:48**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:49**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:49**
+Check git log and quality_reports/plans/ for current state.
