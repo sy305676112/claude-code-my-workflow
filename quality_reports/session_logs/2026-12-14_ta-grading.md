@@ -24,41 +24,6 @@ with a consistent rubric, detailed per-group records and student-facing comments
 ## Open
 - Private repo creation by user, then attach and push.
 
-
----
-**Context compaction (auto) at 14:32**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:32**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:35**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:35**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:35**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:35**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:35**
-Check git log and quality_reports/plans/ for current state.
-
 ## Progress (cont.)
 - 15 evidence files completed; central item-by-item scoring done with calibration rules logged as decided.
 - Spot-checked high-impact calls against report text before finalising.
@@ -69,34 +34,8 @@ Check git log and quality_reports/plans/ for current state.
 - Generic workflow + script + templates committed to this repo (no student data).
 - Private repo creation blocked (integration lacks permission); user to create it, then attach and push.
 
----
-**Context compaction (auto) at 14:35–14:36** (hook fired several times)
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:36**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:38**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:38**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:38**
-Check git log and quality_reports/plans/ for current state.
-
-
----
-**Context compaction (auto) at 14:38**
-Check git log and quality_reports/plans/ for current state.
-
 ## User correction
 - Finals must be whole numbers → mapping changed to [54, 59], step 1 (item scores stay in 0.5 steps internally). Outputs rebuilt; no mapping anomalies.
+
+---
+**Context compaction (auto)** fired repeatedly 14:35–14:38 (pre-compact hook); state is in git log and the plan.
