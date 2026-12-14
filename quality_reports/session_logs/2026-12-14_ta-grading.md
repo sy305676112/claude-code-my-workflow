@@ -68,3 +68,7 @@ Check git log and quality_reports/plans/ for current state.
 ## End of session
 - Generic workflow + script + templates committed to this repo (no student data).
 - Private repo creation blocked (integration lacks permission); user to create it, then attach and push.
+
+---
+**Context compaction (auto) at 14:35–14:36** (hook fired several times)
+Check git log and quality_reports/plans/ for current state.
