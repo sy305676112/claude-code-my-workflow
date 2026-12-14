@@ -152,7 +152,8 @@ extracted text, grades or comments to this repo.**
 
 ## Outcome (2026-12-14)
 
-- 15 reports graded; finals span 55–59 as required (linear min–max from raw).
+- 15 reports graded; finals span 54–59 in whole points (linear min–max from raw).
+- User change: finals must be integers → range widened from [55, 59] (0.5 steps) to [54, 59] (whole points).
 - Calibration change: bonus not capped (raw max 62) — with a 60 cap, 9 of 15 tied at the top.
 - Calibration rules recorded during scoring (Z-model fit, third-party prices, consistency errors, etc.)
   are kept with the private grading data.

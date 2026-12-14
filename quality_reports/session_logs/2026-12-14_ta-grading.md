@@ -72,3 +72,31 @@ Check git log and quality_reports/plans/ for current state.
 ---
 **Context compaction (auto) at 14:35–14:36** (hook fired several times)
 Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:36**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:38**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:38**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:38**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:38**
+Check git log and quality_reports/plans/ for current state.
+
+## User correction
+- Finals must be whole numbers → mapping changed to [54, 59], step 1 (item scores stay in 0.5 steps internally). Outputs rebuilt; no mapping anomalies.
