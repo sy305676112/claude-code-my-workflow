@@ -7,7 +7,7 @@ Usage:
 Inputs
 ------
 rubric_items.json
-    {"raw_total": 60, "step": 0.5, "bonus_max": 2,
+    {"raw_total": 60, "step": 0.5, "bonus_max": 2, "cap_raw": true,   # cap_raw=false: rank on items+bonus
      "final_range": [55, 59], "final_step": 0.5,
      "sections": [{"id": "A", "name": "...", "items": [{"id": "A1", "name": "...", "max": 1}, ...]}, ...]}
 
@@ -86,7 +86,9 @@ def compute(rubric, grades):
             sec[s["id"]] = sum(g["items"][it["id"]]["score"] for it in s["items"])
         base = sum(sec.values())
         bonus = sum(x["points"] for x in g.get("bonus", []))
-        raw = min(base + bonus, rubric["raw_total"])
+        raw = base + bonus
+        if rubric.get("cap_raw", True):
+            raw = min(raw, rubric["raw_total"])
         res[key] = {"sections": sec, "base": base, "bonus": bonus, "raw": raw}
     raws = [r["raw"] for r in res.values()]
     rmin, rmax = min(raws), max(raws)
@@ -114,8 +116,8 @@ def write_outputs(rubric, grades, res, rmin, rmax, out):
     for key in grades:
         g, r = grades[key], res[key]
         L = [f"# Grading Record — {g.get('label', key)}: {g.get('title', '')}", ""]
-        L += [f"- **Raw score:** {fmt(r['raw'])} / {rubric['raw_total']} "
-              f"(items {fmt(r['base'])} + bonus {fmt(r['bonus'])})",
+        L += [f"- **Raw score:** {fmt(r['raw'])} "
+              f"(items {fmt(r['base'])} / {rubric['raw_total']} + bonus {fmt(r['bonus'])} / {fmt(rubric.get('bonus_max', 0))})",
               f"- **Final grade:** **{fmt(r['final'])} / {rubric['raw_total']}** "
               f"(mapped {r['mapped_exact']:.2f} from raw range [{fmt(rmin)}, {fmt(rmax)}] → [{lo}, {hi}])"]
         if "override_reason" in r:
@@ -185,9 +187,10 @@ def write_outputs(rubric, grades, res, rmin, rmax, out):
         L.append(f"| **{s['id']}** | **{fmt(smax)}** | " + " | ".join(f"**{fmt(v)}**" for v in vals)
                  + f" | **{sum(vals) / len(vals):.2f}** |")
     vals = [res[k]["bonus"] for k in keys]
-    L.append("| Bonus | 2 | " + " | ".join(fmt(v) for v in vals) + f" | {sum(vals) / len(vals):.2f} |")
+    L.append(f"| Bonus | {fmt(rubric.get('bonus_max', 0))} | " + " | ".join(fmt(v) for v in vals) + f" | {sum(vals) / len(vals):.2f} |")
     vals = [res[k]["raw"] for k in keys]
-    L.append(f"| **Raw** | **{rubric['raw_total']}** | " + " | ".join(f"**{fmt(v)}**" for v in vals)
+    raw_max = rubric["raw_total"] + (0 if rubric.get("cap_raw", True) else rubric.get("bonus_max", 0))
+    L.append(f"| **Raw** | **{fmt(raw_max)}** | " + " | ".join(f"**{fmt(v)}**" for v in vals)
              + f" | **{sum(vals) / len(vals):.2f}** |")
     L += ["", "## Mapping checks", ""]
     flags = []

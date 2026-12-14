@@ -70,3 +70,11 @@ When a mistake is corrected, append a `[LEARN:category]` entry below.
 [LEARN:meta] Dogfooding principles must be enforced: plan-first, spec-then-plan, quality gates, session logs → we follow our own guide.
 
 [LEARN:meta] Template development work (building infrastructure, docs) doesn't create session logs in quality_reports/ → those are for user work (slides, analysis), not meta-work. Keeps template clean for users who fork.
+
+## Grading
+
+[LEARN:grading] Batch grading consistency: separate reading from judging → one agent per submission extracts evidence with page refs (no scores); one grader scores item-by-item across all submissions and records each calibration rule as it is decided.
+
+[LEARN:grading] Strong cohorts saturate a capped bonus (many ties at max) → keep the raw cap configurable (`cap_raw`) and rank on items + bonus when mapping to a compressed final range.
+
+[LEARN:privacy] Student work, grades and comments never go into a public repo → git-ignored `grading/private/` + separate private repo; commit only the generic workflow.

@@ -23,3 +23,48 @@ with a consistent rubric, detailed per-group records and student-facing comments
 
 ## Open
 - Private repo creation by user, then attach and push.
+
+
+---
+**Context compaction (auto) at 14:32**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:32**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:35**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:35**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:35**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:35**
+Check git log and quality_reports/plans/ for current state.
+
+
+---
+**Context compaction (auto) at 14:35**
+Check git log and quality_reports/plans/ for current state.
+
+## Progress (cont.)
+- 15 evidence files completed; central item-by-item scoring done with calibration rules logged as decided.
+- Spot-checked high-impact calls against report text before finalising.
+- Calibration change: bonus uncapped (raw max 62) to break a 9-way tie at the cap; script now supports `cap_raw`.
+- Outputs built and validated (all finals within 55–59; no mapping anomalies); committed to the local private repo.
+
+## End of session
+- Generic workflow + script + templates committed to this repo (no student data).
+- Private repo creation blocked (integration lacks permission); user to create it, then attach and push.

@@ -1,6 +1,6 @@
 # Plan: TA Grading — FSA Final Report
 
-**Status:** APPROVED (2026-12-14) — in progress
+**Status:** COMPLETED (2026-12-14) — grading done; private data awaiting push to user's private repo
 **Date:** 2026-12-14
 **Branch:** claude/practical-gates-n43lnr
 
@@ -149,3 +149,12 @@ extracted text, grades or comments to this repo.**
 - Every group has all 27 items scored with an evidence note + page ref.
 - Raw totals recomputed by script; finals all within [55, 59].
 - Same-firm pairs scored consistently on shared items.
+
+## Outcome (2026-12-14)
+
+- 15 reports graded; finals span 55–59 as required (linear min–max from raw).
+- Calibration change: bonus not capped (raw max 62) — with a 60 cap, 9 of 15 tied at the top.
+- Calibration rules recorded during scoring (Z-model fit, third-party prices, consistency errors, etc.)
+  are kept with the private grading data.
+- All grades, records, comments and evidence are in git-ignored `grading/private/ta-grading/` (local git repo),
+  to be pushed once the user creates the private GitHub repo.
