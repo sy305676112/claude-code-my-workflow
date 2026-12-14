@@ -159,3 +159,13 @@ extracted text, grades or comments to this repo.**
   are kept with the private grading data.
 - All grades, records, comments and evidence are in git-ignored `grading/private/ta-grading/` (local git repo),
   to be pushed once the user creates the private GitHub repo.
+
+## Round 2 — defensibility (2026-12-14, user request)
+
+- Every deduction re-verified adversarially against the original report; verbatim evidence (PDF + printed page)
+  stored per item. 4 deductions withdrawn as refuted; several justifications narrowed to evidence-backed sub-points.
+- Calibration decisions written as explicit rules (R-xx) in the rubric; cross-group audits for price sources,
+  Porter depth, Z-model fit, debt/lease footnotes and interest coverage. C2 made per-statement.
+- Final mapping: deduction-based, Final = 59 − ⌊points short of 62⌋, min 55 (whole numbers).
+- Shareable per-group deduction sheets generated; challenge-handling guide kept with the private data.
+- Open: one data-source question for the user (unsourced year-end market caps in one report).

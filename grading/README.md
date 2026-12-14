@@ -48,9 +48,16 @@ submissions ──► text extraction (page-marked) ──► evidence extractio
 4. **Central scoring.** One grader scores *item by item across all submissions*
    (horizontal grading), not submission by submission. Use submissions on the same
    topic as calibration anchors. Re-read original pages for borderline calls.
-5. **Map raw → final** if the course needs a compressed range (e.g., 55–59 of 60):
-   `Final = lo + (hi − lo) × (Raw − Raw_min) / (Raw_max − Raw_min)`, rounded to the step.
-6. **Build outputs and check calibration:**
+5. **Verify every deduction** (recommended when grades may be challenged): one agent per submission
+   tries to *refute* each deduction against the original report and returns verbatim quotes with PDF and
+   printed page numbers; refuted deductions are withdrawn. Write each calibration decision as an explicit
+   rule (`R-xx`) in the rubric and run cross-group audits for rules that depend on measurement
+   (e.g., length of an analysis, data sources) so every rule is applied identically.
+6. **Map to the final grade** (`mapping` in `rubric_items.json`):
+   - `deduction` (most defensible): `Final = hi − ⌊points short of the maximum⌋`, clamped to `[lo, hi]`;
+     each full point lost costs one grade point and the grade does not depend on other submissions.
+   - `linear`: `Final = lo + (hi − lo) × (Raw − Raw_min) / (Raw_max − Raw_min)`, rounded to the step (cohort-relative).
+7. **Build outputs and check calibration:**
 
 ```bash
 python3 grading/scripts/build_grades.py \
@@ -64,10 +71,11 @@ computes subtotals/raw/final, and writes:
 
 | File | Content |
 |---|---|
-| `records/<key>.md` | Item scores with rationale + page refs, bonus, internal notes, comment |
+| `records/<key>.md` | Item scores with rule, rationale, evidence; bonus; internal notes; comment |
+| `deduction_sheets/<key>.md` | Every point lost with rule and verbatim evidence — shareable with that submission only |
 | `grades_summary.csv` | One row per submission: section subtotals, raw, final, comment |
 | `comments.md` | All student-facing comments, ready to paste into the LMS |
-| `calibration.md` | Ranking, item × submission matrix with means, mapping anomaly checks |
+| `calibration.md` | Ranking, item × submission matrix, rule-application table (which rule hit whom), mapping checks |
 
 ---
 

@@ -78,3 +78,5 @@ When a mistake is corrected, append a `[LEARN:category]` entry below.
 [LEARN:grading] Strong cohorts saturate a capped bonus (many ties at max) → keep the raw cap configurable (`cap_raw`) and rank on items + bonus when mapping to a compressed final range.
 
 [LEARN:privacy] Student work, grades and comments never go into a public repo → git-ignored `grading/private/` + separate private repo; commit only the generic workflow.
+
+[LEARN:grading] Defensible grading = (1) every deduction verified by an agent told to REFUTE it, with verbatim quotes + page numbers; (2) calibration decisions written as explicit rules applied to all; (3) measurement-type rules (length, data source) audited across all submissions; (4) absolute deduction-based grade mapping so each grade point traces to evidence.
